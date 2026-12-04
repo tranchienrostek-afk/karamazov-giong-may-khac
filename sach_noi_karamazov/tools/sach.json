@@ -1,0 +1,8 @@
+{
+ "_ghi_chu": "Phần chung của cả cuốn sách: phong cách tranh, cỡ tranh tối thiểu. Prompt riêng từng chương ở chuong/<id>/prompts.json.",
+ "ten_sach": "ANH EM NHÀ KARAMAZOV",
+ "tac_gia": "F. M. Dostoevsky",
+ "min_width": 2560,
+ "aspect": "16:9",
+ "common": "Style: painterly 19th-century Russian realist oil painting, in the spirit of Peredvizhniki genre painting; muted warm earth palette, soft candle or window light, visible brush texture, quiet and serious mood. Setting: a Russian provincial town, 1840s–1860s, period-correct clothes and interiors. Composition: cinematic 16:9 with generous margins — keep every face and key action inside the central 80% of the frame (a slow camera pan/zoom will crop the edges); leave clear space above the tallest head — no head may touch the top tenth of the frame; keep the bottom fifth calm and slightly darker (subtitles go there). If a reference image is attached for style, match ONLY its art style, palette and brushwork, NOT its composition, location or people. If a character sheet is attached, match that person's face, hair and build exactly, and their age unless the scene text gives a different age; clothes follow the scene text. Correct anatomy: natural hands with five fingers, correct number of arms and legs. No text, no letters, no readable writing, no watermark, no logo, no signature, no picture frame. Not photorealistic, not anime, not cartoon, not 3D render."
+}

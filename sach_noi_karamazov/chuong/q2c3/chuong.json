@@ -1,0 +1,16 @@
+{
+ "_ghi_chu": "Cấu hình Quyển II, Chương III (tệp Word 'Quyển thứ hai chương 3.docx'). MỚI CHỈ LÀM GIỌNG: canh còn trống, chưa chia cảnh/tranh. Nguồn: tools/docx_to_nguon.py -> nguon/noi_dung_9.md.",
+ "id": "q2c3",
+ "ten": "Quyển II, Chương III",
+ "nguon": "nguon/noi_dung_9.md",
+ "nguon_goc": "C:/desktop_folder/udemy/sach_noi/Quyển thứ hai chương 3.docx",
+ "tieu_de_bia": [
+  "Quyển thứ hai · Cuộc tụ họp không đúng chỗ",
+  "III. Những người đàn bà có đức tin"
+ ],
+ "phim": "output_v1_karamazov_q2c3.mp4",
+ "goi_anh": "2026-12-05_q2_chuong3",
+ "lech": [],
+ "tranh_mem": [],
+ "canh": []
+}

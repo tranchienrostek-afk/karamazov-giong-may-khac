@@ -1,0 +1,396 @@
+# Kịch bản đọc — Anh em nhà Karamazov, Quyển II, Chương III
+
+> Sinh tự động bởi `tools/kich_ban.py` từ `nguon/noi_dung_9.md` (bản sao của `C:/desktop_folder/udemy/sach_noi/Quyển thứ hai chương 3.docx`).
+> Đừng sửa tay file này — sửa nguồn, `tools/lexicon.json` hoặc mục `lech` trong chuong.json rồi chạy lại.
+
+## Chỗ lệch so với văn bản gốc (luật 4: ghi rõ, kèm lý do)
+
+- **Không đọc** heading cấp 1 (`Quyển thứ nhất. …`): đây là nhãn tệp, trùng nội dung hai heading dưới.
+- Heading số La Mã (`IV. …`) được đọc là `Chương bốn. …`; phụ đề giữ số La Mã.
+- Dấu `« »`, `—`, ngoặc đơn, `...` chỉ đổi trong chữ đưa cho giọng (thành dấu phẩy/chấm) để VieNeu ngắt hơi;
+  phụ đề giữ nguyên.
+- Tên riêng và câu tiếng nước ngoài đọc theo phiên âm dưới đây; phụ đề giữ chữ gốc.
+
+| Chữ gốc | Giọng đọc |
+|---|---|
+| Alexei | A lếch xây |
+| kopek | cô pếch |
+| verst | véc xơ tơ |
+| Siberia | Xi bê ri a |
+| Khokhlakova | Khốc la cô va |
+| Stepanida Ilyinishna Bedryagina | Xê pa ni đa I li ních na Bê đri a ghi na |
+| Stepanida | Xê pa ni đa |
+| Ilyinishna | I li ních na |
+| Prokhorovna | Pơ rô khô rốp na |
+| Lizaveta | Li da vê ta |
+| Nikitushka | Ni ki tút ca |
+| Vyshegorye | Vư sê gô ri ê |
+| Rachel | Ra chên |
+
+## Các câu đọc (280 take)
+
+- **S001** · dòng 3 · Quyển thứ hai. Cuộc tụ họp không đúng chỗ
+  - đọc: Quyển thứ hai. Cuộc tụ họp không đúng chỗ.
+- **S002** · dòng 5 · III. Những người đàn bà có đức tin
+  - đọc: Chương ba. Những người đàn bà có đức tin.
+- **S003** · dòng 7 · Phía dưới hành lang nhỏ bằng gỗ được dựng sát vào mặt ngoài của bức tường bao,
+- **S004** · dòng 7 · lần này toàn là phụ nữ đang tụ tập, chừng hai mươi người đàn bà.
+- **S005** · dòng 7 · Họ đã được báo rằng cuối cùng vị trưởng lão cũng sẽ bước ra, và họ tập trung lại để chờ đợi.
+- **S006** · dòng 9 · Hai mẹ con bà địa chủ Khokhlakova, cũng đang chờ gặp vị trưởng lão,
+  - đọc: Hai mẹ con bà địa chủ Khốc la cô va, cũng đang chờ gặp vị trưởng lão,
+- **S007** · dòng 9 · bước ra hành lang, nhưng ở phần dành riêng cho những nữ khách thuộc giới quý tộc.
+- **S008** · dòng 9 · Họ gồm hai người: mẹ và con gái.
+- **S009** · dòng 11 · Bà Khokhlakova, người mẹ, là một phụ nữ giàu có, luôn ăn mặc có khiếu thẩm mỹ,
+  - đọc: Bà Khốc la cô va, người mẹ, là một phụ nữ giàu có, luôn ăn mặc có khiếu thẩm mỹ,
+- **S010** · dòng 11 · còn khá trẻ và rất ưa nhìn, nước da hơi nhợt nhạt, với đôi mắt hết sức linh hoạt và gần như đen tuyền.
+- **S011** · dòng 11 · Bà không quá ba mươi ba tuổi và đã góa chồng được khoảng năm năm.
+- **S012** · dòng 13 · Cô con gái mười bốn tuổi của bà mắc chứng liệt hai chân.
+- **S013** · dòng 13 · Cô bé tội nghiệp đã không thể đi lại được khoảng nửa năm nay,
+- **S014** · dòng 13 · và người ta phải đưa cô đi bằng một chiếc ghế dài có bánh xe, khá thoải mái.
+- **S015** · dòng 13 · Cô có một khuôn mặt nhỏ nhắn, đáng yêu, hơi gầy vì bệnh tật, nhưng vui tươi.
+- **S016** · dòng 13 · Một vẻ gì đó tinh nghịch ánh lên trong đôi mắt to, sẫm màu, với hàng mi dài của cô.
+- **S017** · dòng 15 · Ngay từ mùa xuân, người mẹ đã định đưa con gái ra nước ngoài,
+- **S018** · dòng 15 · nhưng đến mùa hè, vì phải thu xếp công việc ở điền trang nên họ đã chậm trễ.
+- **S019** · dòng 15 · Họ đã sống ở thị trấn chúng tôi khoảng một tuần, chủ yếu vì công việc hơn là vì mục đích hành hương,
+- **S020** · dòng 15 · nhưng ba ngày trước đó họ đã đến thăm vị trưởng lão một lần.
+- **S021** · dòng 17 · Bây giờ họ lại đột nhiên đến, mặc dù biết rằng vị trưởng lão hầu như không còn đủ sức tiếp bất kỳ ai nữa,
+- **S022** · dòng 17 · và tha thiết khẩn cầu được ban cho một lần nữa «niềm hạnh phúc được chiêm ngưỡng vị chữa bệnh vĩ đại».
+  - đọc: và tha thiết khẩn cầu được ban cho một lần nữa niềm hạnh phúc được chiêm ngưỡng vị chữa bệnh vĩ đại.
+- **S023** · dòng 19 · Trong lúc chờ đợi vị trưởng lão xuất hiện, người mẹ ngồi trên một chiếc ghế bên cạnh chiếc ghế của con gái,
+- **S024** · dòng 19 · còn cách bà hai bước chân là một vị tu sĩ già,
+- **S025** · dòng 19 · không phải người của tu viện này, mà là một người từ một tu viện ít được biết đến ở miền bắc xa xôi ghé qua.
+- **S026** · dòng 19 · Ông cũng mong muốn được vị trưởng lão ban phúc.
+- **S027** · dòng 21 · Nhưng khi xuất hiện trên hành lang, vị trưởng lão trước hết đi thẳng về phía dân chúng.
+- **S028** · dòng 21 · Đám đông chen chúc đến gần bậc thềm gồm ba bậc, nối hành lang thấp với khoảng đất bên ngoài.
+- **S029** · dòng 21 · Vị trưởng lão đứng trên bậc cao nhất, đeo dây lễ phục của linh mục và bắt đầu ban phúc cho những người đàn bà đang chen đến gần mình.
+- **S030** · dòng 23 · Người ta dìu đến trước mặt ông một người đàn bà mắc chứng lên cơn la hét, giữ lấy cả hai tay bà.
+- **S031** · dòng 23 · Vừa trông thấy vị trưởng lão, bà đột nhiên bắt đầu nấc lên,
+- **S032** · dòng 23 · phát ra những tiếng rít kỳ quặc, và toàn thân run rẩy như trong một cơn co giật.
+- **S033** · dòng 23 · Vị trưởng lão đặt dây lễ phục lên đầu bà, đọc một lời cầu nguyện ngắn, và bà lập tức im tiếng, trở nên bình tĩnh.
+- **S034** · dòng 25 · Tôi không biết ngày nay thế nào, nhưng vào thời thơ ấu,
+- **S035** · dòng 25 · tôi thường có dịp nhìn thấy và nghe thấy những người đàn bà mắc chứng bệnh ấy trong các làng quê và các tu viện.
+- **S036** · dòng 25 · Người ta đưa họ đến dự thánh lễ;
+- **S037** · dòng 25 · họ la hét hoặc sủa như chó, vang khắp cả nhà thờ,
+- **S038** · dòng 25 · nhưng khi các lễ vật thánh được đưa ra và người ta dẫn họ đến trước những lễ vật ấy, thì tình trạng «quỷ ám»
+  - đọc: nhưng khi các lễ vật thánh được đưa ra và người ta dẫn họ đến trước những lễ vật ấy, thì tình trạng quỷ ám
+- **S039** · dòng 25 · lập tức chấm dứt, và những người bệnh bao giờ cũng trở nên bình tĩnh trong một khoảng thời gian.
+- **S040** · dòng 27 · Điều ấy khiến tôi, khi còn là một đứa trẻ, hết sức sửng sốt và kinh ngạc.
+- **S041** · dòng 29 · Nhưng ngay lúc ấy, khi tôi hỏi han,
+- **S042** · dòng 29 · một số địa chủ và đặc biệt là những người thầy của tôi ở thành phố đã nói
+- **S043** · dòng 29 · với tôi rằng tất cả những điều ấy chỉ là sự giả vờ để trốn tránh lao động,
+- **S044** · dòng 29 · và rằng bao giờ cũng có thể nhổ tận gốc chuyện ấy bằng sự nghiêm khắc thích đáng;
+- **S045** · dòng 29 · đồng thời, người ta còn dẫn ra nhiều câu chuyện khác nhau để chứng minh.
+- **S046** · dòng 31 · Tuy nhiên, về sau, tôi kinh ngạc khi được những người có chuyên môn về
+- **S047** · dòng 31 · y học cho biết rằng ở đây hoàn toàn không có sự giả vờ nào cả,
+- **S048** · dòng 31 · rằng đó là một căn bệnh khủng khiếp của phụ nữ, và dường như chủ yếu xuất hiện ở nước Nga chúng ta,
+- **S049** · dòng 31 · chứng tỏ số phận nặng nề của người phụ nữ nông thôn nước ta.
+- **S050** · dòng 33 · Căn bệnh ấy phát sinh do những công việc lao động kiệt sức quá sớm sau những lần sinh nở khó khăn,
+- **S051** · dòng 33 · bất thường, không có bất kỳ sự trợ giúp y tế nào;
+- **S052** · dòng 33 · ngoài ra còn do những nỗi đau khổ không có lối thoát, do bị đánh đập, vân vân,
+- **S053** · dòng 33 · những điều mà một số người phụ nữ, xét theo bản tính của họ, không thể chịu đựng nổi như những người khác.
+- **S054** · dòng 35 · Còn sự chữa lành kỳ lạ và tức thời đối với người đàn bà đang lên cơn điên cuồng và co giật,
+- **S055** · dòng 35 · ngay khi người ta vừa đưa bà đến trước những lễ vật thánh
+- **S056** · dòng 35 · — điều mà trước kia người ta giải thích với tôi là sự giả vờ,
+  - đọc: điều mà trước kia người ta giải thích với tôi là sự giả vờ,
+- **S057** · dòng 35 · hơn nữa còn là một trò bịp do gần như chính những «người thuộc giới giáo sĩ»
+  - đọc: hơn nữa còn là một trò bịp do gần như chính những người thuộc giới giáo sĩ
+- **S058** · dòng 35 · dàn dựng — thì có lẽ cũng diễn ra theo một cách hoàn toàn tự nhiên.
+  - đọc: dàn dựng, thì có lẽ cũng diễn ra theo một cách hoàn toàn tự nhiên.
+- **S059** · dòng 37 · Những người đàn bà đưa người bệnh đến trước các lễ vật thánh, và điều chủ yếu là chính bản thân người bệnh,
+- **S060** · dòng 37 · đều hoàn toàn tin tưởng, như tin vào một chân lý đã được xác lập,
+- **S061** · dòng 37 · rằng tà linh đang chiếm giữ người bệnh tuyệt nhiên không thể chịu đựng nổi việc
+- **S062** · dòng 37 · người ta đưa bà đến trước các lễ vật thánh và bắt bà cúi mình trước chúng.
+- **S063** · dòng 39 · Bởi vậy, ở người đàn bà mắc bệnh thần kinh, và dĩ nhiên cũng mắc bệnh về tâm thần ấy,
+- **S064** · dòng 39 · bao giờ cũng xảy ra (và tất yếu phải xảy ra) một sự chấn động nào
+  - đọc: bao giờ cũng xảy ra, và tất yếu phải xảy ra, một sự chấn động nào
+- **S065** · dòng 39 · đó của toàn bộ cơ thể vào khoảnh khắc bà cúi mình trước những lễ vật thánh,
+- **S066** · dòng 39 · một sự chấn động do sự chờ đợi một phép màu chữa lành nhất định
+- **S067** · dòng 39 · sẽ xảy ra và do niềm tin hoàn toàn rằng phép màu ấy sẽ xảy ra.
+- **S068** · dòng 41 · Và nó đã xảy ra, dù chỉ trong một phút.
+- **S069** · dòng 43 · Chính điều ấy cũng vừa xảy ra lúc này, ngay khi vị trưởng lão phủ dây lễ phục lên người đàn bà mắc bệnh.
+- **S070** · dòng 45 · Nhiều người trong số những người đàn bà đang chen đến gần ông đầm đìa nước mắt vì xúc động và hân hoan trước tác động của khoảnh khắc ấy;
+- **S071** · dòng 45 · những người khác cố sức để được hôn dù chỉ một mép áo của ông, một số người lại cất tiếng than khóc điều gì đó.
+- **S072** · dòng 47 · Ông ban phúc cho tất cả mọi người và trò chuyện với một vài người trong số họ.
+- **S073** · dòng 49 · Ông đã biết người đàn bà mắc chứng lên cơn ấy từ trước;
+- **S074** · dòng 49 · người ta đưa bà đến từ một nơi không xa, từ một ngôi làng chỉ cách tu viện chừng sáu verst,
+  - đọc: người ta đưa bà đến từ một nơi không xa, từ một ngôi làng chỉ cách tu viện chừng sáu véc xơ tơ,
+- **S075** · dòng 49 · và trước kia cũng đã từng đưa bà đến gặp ông.
+- **S076** · dòng 51 · — Còn đây là một người từ xa đến!
+  - đọc: Còn đây là một người từ xa đến.
+- **S077** · dòng 51 · — ông chỉ vào một người đàn bà vẫn chưa hề già, nhưng hết sức gầy gò và hốc hác,
+  - đọc: ông chỉ vào một người đàn bà vẫn chưa hề già, nhưng hết sức gầy gò và hốc hác,
+- **S078** · dòng 51 · khuôn mặt không chỉ rám nắng mà dường như đã đen sạm cả đi.
+- **S079** · dòng 51 · Bà đang quỳ gối và nhìn vị trưởng lão bằng một ánh mắt bất động.
+- **S080** · dòng 51 · Trong ánh mắt ấy có một vẻ gì đó gần như cuồng loạn.
+- **S081** · dòng 53 · — Từ xa đến, thưa cha, từ xa đến, cách đây ba trăm verst.
+  - đọc: Từ xa đến, thưa cha, từ xa đến, cách đây ba trăm véc xơ tơ.
+- **S082** · dòng 53 · Từ xa đến, cha ạ, từ xa đến, — người đàn bà nói bằng một giọng ngân nga,
+  - đọc: Từ xa đến, cha ạ, từ xa đến, người đàn bà nói bằng một giọng ngân nga,
+- **S083** · dòng 53 · đầu nhẹ nhàng lắc từ bên này sang bên kia, một tay chống lên má.
+- **S084** · dòng 53 · Bà nói như thể đang cất tiếng than khóc.
+- **S085** · dòng 55 · Trong dân chúng có một thứ đau khổ câm lặng và hết sức nhẫn nại; nó thu mình vào bên trong và im lặng.
+- **S086** · dòng 55 · Nhưng cũng có một thứ đau khổ đã làm tâm hồn rạn vỡ:
+- **S087** · dòng 55 · nó một lần tuôn trào thành nước mắt, và từ khoảnh khắc ấy trở đi, nó biến thành những lời than khóc.
+- **S088** · dòng 55 · Điều này đặc biệt thường gặp ở phụ nữ.
+- **S089** · dòng 57 · Nhưng nỗi đau ấy không hề nhẹ hơn nỗi đau câm lặng.
+- **S090** · dòng 57 · Những lời than khóc ở đây chỉ làm dịu nỗi đau bằng cách càng khoét sâu và xé nát trái tim hơn nữa.
+- **S091** · dòng 57 · Một nỗi đau như thế thậm chí không mong muốn được an ủi, nó tự nuôi dưỡng mình bằng cảm giác rằng không gì có thể xoa dịu được nó.
+- **S092** · dòng 59 · Những lời than khóc chỉ là nhu cầu không ngừng khơi lại vết thương.
+- **S093** · dòng 61 · — Chắc là thuộc tầng lớp thị dân phải không?
+  - đọc: Chắc là thuộc tầng lớp thị dân phải không?
+- **S094** · dòng 61 · — vị trưởng lão hỏi tiếp, chăm chú nhìn bà với vẻ quan tâm.
+  - đọc: vị trưởng lão hỏi tiếp, chăm chú nhìn bà với vẻ quan tâm.
+- **S095** · dòng 63 · — Chúng con là người thành phố, thưa cha, người thành phố, vốn là dân nông dân, nhưng sống ở thành phố.
+  - đọc: Chúng con là người thành phố, thưa cha, người thành phố, vốn là dân nông dân, nhưng sống ở thành phố.
+- **S096** · dòng 63 · Con đến để được gặp cha, cha ạ.
+- **S097** · dòng 63 · Chúng con đã nghe nói về cha, đã nghe nói nhiều.
+- **S098** · dòng 63 · Con vừa chôn cất đứa con trai bé bỏng của mình, rồi đi cầu nguyện với Chúa.
+- **S099** · dòng 63 · Con đã đến ba tu viện, rồi người ta chỉ bảo con:
+- **S100** · dòng 63 · «Nastasyushka ơi, hãy ghé cả nơi này nữa», tức là đến chỗ cha đây, cha yêu quý ạ, đến chỗ cha.
+  - đọc: Nastasyushka ơi, hãy ghé cả nơi này nữa, tức là đến chỗ cha đây, cha yêu quý ạ, đến chỗ cha.
+- **S101** · dòng 63 · Con đã đến, hôm qua đã dự buổi lễ, còn hôm nay thì đến gặp cha.
+- **S102** · dòng 65 · — Con khóc vì điều gì vậy?
+  - đọc: Con khóc vì điều gì vậy?
+- **S103** · dòng 67 · — Con thương đứa con trai của con, thưa cha, nó mới gần ba tuổi, chỉ còn thiếu ba tháng nữa là tròn ba tuổi.
+  - đọc: Con thương đứa con trai của con, thưa cha, nó mới gần ba tuổi, chỉ còn thiếu ba tháng nữa là tròn ba tuổi.
+- **S104** · dòng 67 · Con đau khổ vì đứa con trai của con, cha ạ, vì đứa con trai của con.
+- **S105** · dòng 67 · Nó là đứa con trai cuối cùng còn lại của chúng con.
+- **S106** · dòng 67 · Vợ chồng con, con và Nikitushka, đã có bốn đứa con, nhưng con cái chúng con chẳng đứa nào sống được,
+  - đọc: Vợ chồng con, con và Ni ki tút ca, đã có bốn đứa con, nhưng con cái chúng con chẳng đứa nào sống được,
+- **S107** · dòng 67 · chẳng đứa nào sống được, cha yêu quý ạ, chẳng đứa nào sống được.
+- **S108** · dòng 69 · Ba đứa đầu tiên con đã chôn cất, con cũng không quá đau buồn vì chúng,
+- **S109** · dòng 69 · nhưng đứa cuối cùng này, con đã chôn cất nó rồi mà không thể nào quên được nó.
+- **S110** · dòng 71 · Cứ như thể nó đang đứng ngay trước mặt con đây, không chịu rời đi.
+- **S111** · dòng 71 · Nó làm tâm hồn con héo hon.
+- **S112** · dòng 71 · Hễ nhìn thấy những bộ đồ lót nhỏ bé của nó, chiếc áo nhỏ hay đôi ủng nhỏ của nó là con lại òa lên khóc.
+- **S113** · dòng 71 · Con bày ra tất cả những gì nó để lại, từng món đồ của nó, nhìn chúng rồi khóc rống lên.
+- **S114** · dòng 73 · Con nói với Nikitushka, chồng con ấy: mình ơi, hãy cho tôi đi hành hương cầu nguyện.
+  - đọc: Con nói với Ni ki tút ca, chồng con ấy: mình ơi, hãy cho tôi đi hành hương cầu nguyện.
+- **S115** · dòng 75 · Chồng con làm nghề đánh xe ngựa, chúng con không nghèo, thưa cha, không nghèo đâu,
+- **S116** · dòng 75 · chúng con tự kinh doanh nghề xe ngựa, mọi thứ đều là của riêng mình, cả ngựa lẫn xe.
+- **S117** · dòng 77 · Nhưng bây giờ chúng con cần những của cải ấy để làm gì?
+- **S118** · dòng 79 · Không có con ở nhà, Nikitushka của con chắc đã bắt đầu uống rượu say sưa, nhất định là như thế, mà trước kia cũng vậy:
+  - đọc: Không có con ở nhà, Ni ki tút ca của con chắc đã bắt đầu uống rượu say sưa, nhất định là như thế, mà trước kia cũng vậy:
+- **S119** · dòng 79 · con chỉ vừa quay mặt đi một chút là anh ấy đã buông thả mình rồi.
+- **S120** · dòng 81 · Nhưng bây giờ con cũng chẳng nghĩ đến anh ấy nữa.
+- **S121** · dòng 83 · Con đã rời nhà sang tháng thứ ba rồi.
+- **S122** · dòng 83 · Con đã quên hết, quên tất cả mọi thứ và không muốn nhớ lại nữa; mà bây giờ con còn có thể sống với anh ấy thế nào đây?
+- **S123** · dòng 85 · Con đã dứt bỏ anh ấy rồi, dứt bỏ rồi, dứt bỏ tất cả mọi người rồi.
+- **S124** · dòng 85 · Bây giờ con chẳng muốn nhìn thấy ngôi nhà của mình, chẳng muốn nhìn thấy của cải của mình, chẳng muốn nhìn thấy bất cứ thứ gì nữa!
+  - đọc: Bây giờ con chẳng muốn nhìn thấy ngôi nhà của mình, chẳng muốn nhìn thấy của cải của mình, chẳng muốn nhìn thấy bất cứ thứ gì nữa.
+- **S125** · dòng 87 · — Thế này nhé, người mẹ ạ, — vị trưởng lão nói, — một lần nọ, vào thời xa xưa,
+  - đọc: Thế này nhé, người mẹ ạ, vị trưởng lão nói, một lần nọ, vào thời xa xưa,
+- **S126** · dòng 87 · một vị thánh vĩ đại trông thấy trong nhà thờ một người mẹ cũng đang khóc lóc như con,
+- **S127** · dòng 87 · cũng vì đứa con bé bỏng của mình, đứa con duy nhất mà Chúa đã gọi về với Người.
+- **S128** · dòng 89 · «Chẳng lẽ con không biết», — vị thánh nói với người mẹ ấy, — «những đứa trẻ bé bỏng này mạnh dạn biết bao trước ngai Thiên Chúa?
+  - đọc: Chẳng lẽ con không biết, vị thánh nói với người mẹ ấy, những đứa trẻ bé bỏng này mạnh dạn biết bao trước ngai Thiên Chúa?
+- **S129** · dòng 89 · Thậm chí trong vương quốc thiên đàng, không có ai mạnh dạn hơn chúng:
+- **S130** · dòng 91 · Lạy Chúa, Người đã ban cho chúng con sự sống, — chúng thưa với Thiên Chúa, —
+  - đọc: Lạy Chúa, Người đã ban cho chúng con sự sống, chúng thưa với Thiên Chúa,
+- **S131** · dòng 91 · vậy mà chúng con vừa mới nhìn thấy sự sống ấy thì Người đã lấy nó lại khỏi chúng con.
+- **S132** · dòng 93 · Và chúng cầu xin, chất vấn một cách mạnh dạn đến mức Chúa lập tức ban cho chúng phẩm vị thiên thần.
+- **S133** · dòng 95 · Bởi vậy», — vị thánh nói, — «con cũng hãy vui mừng lên, người mẹ ạ, đừng khóc nữa,
+  - đọc: Bởi vậy, vị thánh nói, con cũng hãy vui mừng lên, người mẹ ạ, đừng khóc nữa,
+- **S134** · dòng 95 · bởi đứa con bé bỏng của con giờ đây đang ở bên Chúa, giữa hàng ngũ các thiên thần của Người.»
+  - đọc: bởi đứa con bé bỏng của con giờ đây đang ở bên Chúa, giữa hàng ngũ các thiên thần của Người.
+- **S135** · dòng 97 · Đó là những lời vị thánh đã nói với người đàn bà đang khóc vào thời xa xưa ấy.
+- **S136** · dòng 97 · Ông là một vị thánh vĩ đại và không thể nói với bà điều gì không đúng sự thật.
+- **S137** · dòng 99 · Bởi vậy, con cũng hãy biết rằng, người mẹ ạ, đứa con bé bỏng của con giờ đây chắc chắn đang đứng trước ngai Chúa,
+- **S138** · dòng 99 · đang vui mừng, đang hân hoan và đang cầu nguyện với Thiên Chúa cho con.
+- **S139** · dòng 101 · Vì thế, con cứ khóc, nhưng hãy vui mừng.
+- **S140** · dòng 103 · Người đàn bà lắng nghe ông, một tay chống lên má, mắt nhìn xuống.
+- **S141** · dòng 103 · Bà thở dài một hơi thật sâu.
+- **S142** · dòng 105 · — Chính Nikitushka cũng đã an ủi con như vậy, từng lời giống hệt cha, anh ấy nói:
+  - đọc: Chính Ni ki tút ca cũng đã an ủi con như vậy, từng lời giống hệt cha, anh ấy nói:
+- **S143** · dòng 107 · «Mình thật chẳng hiểu gì cả, mình khóc làm gì, con trai chúng ta giờ đây chắc chắn đang cùng các thiên thần ca hát trước mặt Chúa Trời.»
+  - đọc: Mình thật chẳng hiểu gì cả, mình khóc làm gì, con trai chúng ta giờ đây chắc chắn đang cùng các thiên thần ca hát trước mặt Chúa Trời.
+- **S144** · dòng 109 · Anh ấy nói với con như vậy, mà chính anh ấy cũng khóc, con nhìn thấy anh ấy khóc, khóc giống hệt như con.
+- **S145** · dòng 111 · «Em biết mà, Nikitushka ạ», — con nói, — «nó còn có thể ở đâu được nữa nếu không phải ở bên Chúa Trời?
+  - đọc: Em biết mà, Ni ki tút ca ạ, con nói, nó còn có thể ở đâu được nữa nếu không phải ở bên Chúa Trời?
+- **S146** · dòng 111 · Nhưng ở đây, ở bên chúng ta, Nikitushka ạ, nó không còn nữa, không còn ở ngay bên cạnh chúng ta, ngồi như nó vẫn thường ngồi trước kia!»
+  - đọc: Nhưng ở đây, ở bên chúng ta, Ni ki tút ca ạ, nó không còn nữa, không còn ở ngay bên cạnh chúng ta, ngồi như nó vẫn thường ngồi trước kia.
+- **S147** · dòng 113 · Giá như con chỉ được nhìn thấy nó thêm một lần thôi,
+- **S148** · dòng 113 · chỉ một lần duy nhất được nhìn thấy nó lần nữa, con cũng sẽ không đến gần nó, không thốt lên một lời,
+- **S149** · dòng 113 · con sẽ nấp trong một góc, chỉ cần được nhìn thấy nó trong một phút duy nhất,
+- **S150** · dòng 113 · được nghe tiếng nó chơi ngoài sân, rồi chạy vào, như nó vẫn thường làm, cất cái giọng bé nhỏ của nó mà gọi:
+- **S151** · dòng 115 · «Mẹ ơi, mẹ đâu rồi?»
+  - đọc: Mẹ ơi, mẹ đâu rồi?
+- **S152** · dòng 117 · Giá như con chỉ được nghe một lần tiếng đôi chân bé nhỏ của nó bước qua căn phòng, chỉ một lần duy nhất thôi,
+- **S153** · dòng 117 · đôi chân nhỏ của nó bước lộc cộc, lộc cộc, nhanh thật nhanh, con vẫn nhớ nó thường chạy đến chỗ con như thế nào, vừa reo vừa cười.
+- **S154** · dòng 119 · Giá như con chỉ được nghe tiếng đôi chân nhỏ ấy, con sẽ nghe thấy, con sẽ nhận ra ngay!
+  - đọc: Giá như con chỉ được nghe tiếng đôi chân nhỏ ấy, con sẽ nghe thấy, con sẽ nhận ra ngay.
+- **S155** · dòng 121 · Nhưng nó không còn nữa, thưa cha, không còn nữa, và con sẽ chẳng bao giờ được nghe thấy nó nữa!
+  - đọc: Nhưng nó không còn nữa, thưa cha, không còn nữa, và con sẽ chẳng bao giờ được nghe thấy nó nữa.
+- **S156** · dòng 123 · Đây là chiếc thắt lưng nhỏ của nó, còn nó thì không còn nữa,
+- **S157** · dòng 123 · và từ nay con sẽ chẳng bao giờ được nhìn thấy, chẳng bao giờ được nghe thấy nó nữa!..
+  - đọc: và từ nay con sẽ chẳng bao giờ được nhìn thấy, chẳng bao giờ được nghe thấy nó nữa..
+- **S158** · dòng 125 · Bà lấy từ trong ngực áo ra một chiếc thắt lưng nhỏ có viền kim tuyến của con trai mình,
+- **S159** · dòng 125 · và chỉ vừa nhìn thấy nó, toàn thân bà đã run lên vì những tiếng nức nở.
+- **S160** · dòng 125 · Bà lấy những ngón tay che mắt, nhưng nước mắt đột nhiên tuôn ra thành dòng qua những kẽ ngón tay.
+- **S161** · dòng 127 · — Còn điều này, — vị trưởng lão nói, — chính là lời xưa kia:
+  - đọc: Còn điều này, vị trưởng lão nói, chính là lời xưa kia:
+- **S162** · dòng 127 · «Rachel khóc thương các con mình và không thể được an ủi, bởi chúng không còn nữa»,
+  - đọc: Ra chên khóc thương các con mình và không thể được an ủi, bởi chúng không còn nữa,
+- **S163** · dòng 127 · và đó là số phận đã được định cho các con, những người mẹ, trên mặt đất này.
+- **S164** · dòng 129 · Con đừng tìm sự an ủi, cũng không cần phải tìm sự an ủi, cứ đừng an ủi mình và hãy khóc đi.
+- **S165** · dòng 129 · Chỉ có điều, mỗi lần khóc, con hãy luôn luôn nhớ rằng đứa con trai của con là một trong những thiên thần của Thiên Chúa,
+- **S166** · dòng 129 · rằng từ nơi ấy nó đang nhìn xuống con, đang trông thấy con,
+- **S167** · dòng 129 · đang vui mừng trước những giọt nước mắt của con và chỉ cho Chúa Trời thấy những giọt nước mắt ấy.
+- **S168** · dòng 131 · Con sẽ còn phải trải qua tiếng khóc lớn lao của tình mẫu tử ấy trong một thời gian dài nữa,
+- **S169** · dòng 131 · nhưng cuối cùng nó sẽ biến thành một niềm vui thanh thản đối với con,
+- **S170** · dòng 131 · và những giọt nước mắt cay đắng của con sẽ chỉ còn là những giọt nước
+- **S171** · dòng 131 · mắt xúc động dịu dàng và thanh tẩy trái tim, cứu con khỏi những tội lỗi.
+- **S172** · dòng 133 · Còn đứa con bé bỏng của con, ta sẽ cầu nguyện cho linh hồn nó được an nghỉ. Nó tên là gì?
+- **S173** · dòng 135 · — Alexei, thưa cha.
+  - đọc: A lếch xây, thưa cha.
+- **S174** · dòng 137 · — Một cái tên đáng yêu. Đặt theo thánh Alexei, người của Thiên Chúa phải không?
+  - đọc: Một cái tên đáng yêu. Đặt theo thánh A lếch xây, người của Thiên Chúa phải không?
+- **S175** · dòng 139 · — Người của Thiên Chúa, thưa cha, người của Thiên Chúa, Alexei, người của Thiên Chúa!
+  - đọc: Người của Thiên Chúa, thưa cha, người của Thiên Chúa, A lếch xây, người của Thiên Chúa.
+- **S176** · dòng 141 · — Một vị thánh cao cả biết bao!
+  - đọc: Một vị thánh cao cả biết bao.
+- **S177** · dòng 141 · Ta sẽ cầu nguyện cho nó, người mẹ ạ, ta sẽ cầu nguyện,
+- **S178** · dòng 141 · và trong lời cầu nguyện ta cũng sẽ nhớ đến nỗi đau buồn của con, sẽ cầu nguyện cho sức khỏe của chồng con.
+- **S179** · dòng 141 · Chỉ có điều, con bỏ rơi chồng mình là có tội.
+- **S180** · dòng 143 · Hãy trở về với chồng và chăm sóc anh ấy.
+- **S181** · dòng 143 · Từ nơi ấy, con trai của con sẽ nhìn thấy rằng con đã bỏ rơi cha nó, và nó sẽ khóc thương cả hai người;
+- **S182** · dòng 143 · vậy tại sao con lại phá vỡ niềm hạnh phúc của nó?
+- **S183** · dòng 145 · Bởi nó vẫn sống, vẫn sống, vì linh hồn sống mãi mãi; tuy nó không còn ở trong nhà, nhưng nó vẫn vô hình ở bên cạnh các con.
+- **S184** · dòng 147 · Làm sao nó có thể trở về nhà, nếu con nói rằng con đã căm ghét ngôi nhà của mình?
+- **S185** · dòng 147 · Nó sẽ trở về với ai, nếu không tìm thấy cả hai người, cha và mẹ nó, ở bên nhau?
+- **S186** · dòng 149 · Bây giờ nó hiện về trong những giấc mơ của con, và con đau khổ, nhưng khi ấy nó sẽ gửi đến cho con những giấc mơ dịu dàng.
+- **S187** · dòng 151 · Hãy trở về với chồng đi, người mẹ ạ, hãy trở về ngay trong ngày hôm nay.
+- **S188** · dòng 153 · — Con sẽ về, cha yêu quý ạ, theo lời cha, con sẽ về.
+  - đọc: Con sẽ về, cha yêu quý ạ, theo lời cha, con sẽ về.
+- **S189** · dòng 153 · Cha đã thấu hiểu trái tim con.
+- **S190** · dòng 153 · Nikitushka, Nikitushka của em ơi, anh đang chờ em, anh yêu quý ơi, anh đang chờ em!
+  - đọc: Ni ki tút ca, Ni ki tút ca của em ơi, anh đang chờ em, anh yêu quý ơi, anh đang chờ em.
+- **S191** · dòng 153 · — người đàn bà bắt đầu cất tiếng than khóc.
+  - đọc: người đàn bà bắt đầu cất tiếng than khóc.
+- **S192** · dòng 155 · Nhưng vị trưởng lão đã quay sang một bà lão nhỏ bé, rất già, ăn mặc không theo lối của những người hành hương, mà theo lối người thành phố.
+- **S193** · dòng 155 · Nhìn vào đôi mắt bà, có thể thấy rằng bà có một việc gì đó và đến đây để trình bày một điều gì đó.
+- **S194** · dòng 157 · Bà tự giới thiệu mình là vợ góa của một hạ sĩ quan, không phải từ xa đến, mà ngay tại thị trấn chúng tôi.
+- **S195** · dòng 157 · Đứa con trai nhỏ của bà, Vasenka, từng làm việc ở một cơ quan quân nhu nào đó, rồi đi Siberia, đến Irkutsk.
+  - đọc: Đứa con trai nhỏ của bà, Vasenka, từng làm việc ở một cơ quan quân nhu nào đó, rồi đi Xi bê ri a, đến Irkutsk.
+- **S196** · dòng 157 · Từ đó, anh đã hai lần viết thư về, nhưng bây giờ đã một năm rồi không còn viết thư nữa.
+- **S197** · dòng 157 · Bà đã tìm cách hỏi thăm tin tức về anh, nhưng nói thật ra, bà cũng chẳng biết phải hỏi thăm ở đâu.
+- **S198** · dòng 159 · — Thế rồi mới hôm nọ, Stepanida Ilyinishna Bedryagina, một bà thương nhân giàu có, nói với con:
+  - đọc: Thế rồi mới hôm nọ, Xê pa ni đa I li ních na Bê đri a ghi na, một bà thương nhân giàu có, nói với con:
+- **S199** · dòng 159 · «Prokhorovna ạ, bà hãy ghi tên con trai mình vào danh sách cầu nguyện tưởng niệm, đem đến nhà thờ và cầu nguyện cho linh hồn nó được an nghỉ.
+  - đọc: Pơ rô khô rốp na ạ, bà hãy ghi tên con trai mình vào danh sách cầu nguyện tưởng niệm, đem đến nhà thờ và cầu nguyện cho linh hồn nó được an nghỉ.
+- **S200** · dòng 159 · Linh hồn nó sẽ cảm thấy khắc khoải, rồi nó sẽ viết thư về.»
+  - đọc: Linh hồn nó sẽ cảm thấy khắc khoải, rồi nó sẽ viết thư về.
+- **S201** · dòng 161 · «Và điều này», — Stepanida Ilyinishna nói, — «hoàn toàn chắc chắn, đã được thử nghiệm nhiều lần rồi.»
+  - đọc: Và điều này, Xê pa ni đa I li ních na nói, hoàn toàn chắc chắn, đã được thử nghiệm nhiều lần rồi.
+- **S202** · dòng 163 · Nhưng con vẫn còn nghi ngờ… Cha là ánh sáng của chúng con, điều ấy đúng hay không đúng, và làm như thế liệu có tốt không?
+  - đọc: Nhưng con vẫn còn nghi ngờ, Cha là ánh sáng của chúng con, điều ấy đúng hay không đúng, và làm như thế liệu có tốt không?
+- **S203** · dòng 165 · — Đừng có nghĩ đến chuyện ấy nữa.
+  - đọc: Đừng có nghĩ đến chuyện ấy nữa.
+- **S204** · dòng 165 · Ngay cả việc hỏi về điều ấy cũng đáng xấu hổ.
+- **S205** · dòng 165 · Mà làm sao có thể như vậy được, một linh hồn còn đang sống, lại được chính mẹ ruột mình cầu nguyện như thể đã chết!
+  - đọc: Mà làm sao có thể như vậy được, một linh hồn còn đang sống, lại được chính mẹ ruột mình cầu nguyện như thể đã chết.
+- **S206** · dòng 167 · Đó là một tội lỗi lớn, chẳng khác gì việc sử dụng tà thuật, chỉ vì sự thiếu hiểu biết của con mà con mới được tha thứ.
+- **S207** · dòng 169 · Tốt hơn hết, con hãy cầu xin Nữ Vương Thiên Đàng, Đấng mau chóng che chở và giúp đỡ chúng ta,
+- **S208** · dòng 169 · ban sức khỏe cho con trai con, đồng thời tha thứ cho con vì ý nghĩ sai lầm ấy.
+- **S209** · dòng 171 · Và đây là điều ta còn muốn nói với con, Prokhorovna:
+  - đọc: Và đây là điều ta còn muốn nói với con, Pơ rô khô rốp na:
+- **S210** · dòng 171 · hoặc là chính con trai con sẽ sớm trở về với con, hoặc là nhất định nó sẽ gửi thư về. Con cứ biết chắc như vậy.
+- **S211** · dòng 173 · Hãy đi đi, và từ nay hãy yên lòng.
+- **S212** · dòng 173 · Con trai con vẫn còn sống, ta nói với con như thế.
+- **S213** · dòng 175 · — Cha yêu quý của chúng con, xin Chúa ban thưởng cho cha, người ân nhân của chúng con,
+  - đọc: Cha yêu quý của chúng con, xin Chúa ban thưởng cho cha, người ân nhân của chúng con,
+- **S214** · dòng 175 · người cầu nguyện cho tất cả chúng con và cho những tội lỗi của chúng con…
+  - đọc: người cầu nguyện cho tất cả chúng con và cho những tội lỗi của chúng con,
+- **S215** · dòng 177 · Nhưng vị trưởng lão đã nhận thấy trong đám đông một đôi mắt rực cháy đang hướng về phía mình,
+- **S216** · dòng 177 · đôi mắt của một người đàn bà nông dân kiệt quệ, trông như mắc bệnh lao, mặc dù vẫn còn trẻ.
+- **S217** · dòng 179 · Bà lặng lẽ nhìn ông, đôi mắt như đang cầu xin một điều gì đó, nhưng dường như bà lại sợ đến gần.
+- **S218** · dòng 181 · — Con có chuyện gì vậy, người con yêu quý?
+  - đọc: Con có chuyện gì vậy, người con yêu quý?
+- **S219** · dòng 183 · — Xin giải thoát cho linh hồn con, cha yêu quý ạ, — bà nói khẽ, chậm rãi, rồi quỳ xuống và cúi lạy dưới chân ông.
+  - đọc: Xin giải thoát cho linh hồn con, cha yêu quý ạ, bà nói khẽ, chậm rãi, rồi quỳ xuống và cúi lạy dưới chân ông.
+- **S220** · dòng 185 · — Con đã phạm tội, cha yêu quý ạ, con sợ tội lỗi của mình.
+  - đọc: Con đã phạm tội, cha yêu quý ạ, con sợ tội lỗi của mình.
+- **S221** · dòng 187 · Vị trưởng lão ngồi xuống bậc thềm thấp nhất, còn người đàn bà tiến lại gần ông mà vẫn quỳ trên đầu gối.
+- **S222** · dòng 189 · — Con góa chồng đã sang năm thứ ba rồi, — bà bắt đầu nói gần như thì thầm, bản thân dường như đang run rẩy.
+  - đọc: Con góa chồng đã sang năm thứ ba rồi, bà bắt đầu nói gần như thì thầm, bản thân dường như đang run rẩy.
+- **S223** · dòng 189 · — Cuộc sống khi có chồng thật nặng nề, ông ấy đã già, ông ấy đánh đập con đau đớn lắm.
+  - đọc: Cuộc sống khi có chồng thật nặng nề, ông ấy đã già, ông ấy đánh đập con đau đớn lắm.
+- **S224** · dòng 189 · Khi ông ấy nằm bệnh, con nhìn ông ấy và nghĩ: nếu ông ấy khỏi bệnh, nếu ông ấy lại đứng dậy được, thì rồi sẽ ra sao?
+- **S225** · dòng 189 · Và lúc ấy, chính cái ý nghĩ đó đã nảy sinh trong con…
+  - đọc: Và lúc ấy, chính cái ý nghĩ đó đã nảy sinh trong con,
+- **S226** · dòng 191 · — Khoan đã, — vị trưởng lão nói, rồi đưa tai mình đến sát môi bà.
+  - đọc: Khoan đã, vị trưởng lão nói, rồi đưa tai mình đến sát môi bà.
+- **S227** · dòng 193 · Người đàn bà tiếp tục nói bằng một giọng thì thầm rất khẽ, đến mức hầu như không thể nghe được bất cứ điều gì. Bà nhanh chóng nói xong.
+- **S228** · dòng 195 · — Sang năm thứ ba rồi phải không? — vị trưởng lão hỏi.
+  - đọc: Sang năm thứ ba rồi phải không? vị trưởng lão hỏi.
+- **S229** · dòng 197 · — Sang năm thứ ba rồi. Lúc đầu con không nghĩ đến, nhưng bây giờ con bắt đầu đau ốm, nỗi khắc khoải cứ bám lấy con.
+  - đọc: Sang năm thứ ba rồi. Lúc đầu con không nghĩ đến, nhưng bây giờ con bắt đầu đau ốm, nỗi khắc khoải cứ bám lấy con.
+- **S230** · dòng 199 · — Từ xa đến sao?
+  - đọc: Từ xa đến sao?
+- **S231** · dòng 201 · — Cách đây năm trăm verst.
+  - đọc: Cách đây năm trăm véc xơ tơ.
+- **S232** · dòng 203 · — Con đã nói điều ấy khi xưng tội chưa?
+  - đọc: Con đã nói điều ấy khi xưng tội chưa?
+- **S233** · dòng 205 · — Con đã nói rồi, đã nói đến hai lần.
+  - đọc: Con đã nói rồi, đã nói đến hai lần.
+- **S234** · dòng 207 · — Người ta có cho con được rước lễ không?
+  - đọc: Người ta có cho con được rước lễ không?
+- **S235** · dòng 209 · — Có cho. Nhưng con sợ; con sợ chết.
+  - đọc: Có cho. Nhưng con sợ; con sợ chết.
+- **S236** · dòng 211 · — Đừng sợ bất cứ điều gì, và đừng bao giờ sợ hãi, cũng đừng đau buồn khắc khoải nữa.
+  - đọc: Đừng sợ bất cứ điều gì, và đừng bao giờ sợ hãi, cũng đừng đau buồn khắc khoải nữa.
+- **S237** · dòng 211 · Chỉ cần lòng ăn năn trong con không cạn kiệt, thì Thiên Chúa sẽ tha thứ tất cả.
+- **S238** · dòng 213 · Vả lại, trên toàn cõi thế gian này không có và cũng không thể có
+- **S239** · dòng 213 · một tội lỗi nào mà Chúa lại không tha thứ cho người thực lòng ăn năn.
+- **S240** · dòng 215 · Con người cũng hoàn toàn không thể phạm một tội lỗi lớn đến mức làm cạn kiệt tình yêu thương vô hạn của Thiên Chúa.
+- **S241** · dòng 217 · Hay chẳng lẽ có thể tồn tại một tội lỗi lớn hơn cả tình yêu thương của Thiên Chúa sao?
+- **S242** · dòng 219 · Con chỉ hãy chăm lo đến sự ăn năn, sự ăn năn không ngừng, còn nỗi sợ hãi thì hãy hoàn toàn xua đuổi nó đi.
+- **S243** · dòng 221 · Hãy tin rằng Thiên Chúa yêu thương con đến mức con thậm chí không thể tưởng tượng nổi,
+- **S244** · dòng 221 · rằng Người yêu thương con ngay cả khi con mang tội lỗi của mình, ngay cả khi con đang ở trong tội lỗi.
+- **S245** · dòng 223 · Và từ lâu đã có lời rằng: trên thiên đàng, niềm vui vì một người ăn năn còn lớn hơn niềm vui vì mười người công chính.
+- **S246** · dòng 225 · Vậy hãy đi đi và đừng sợ hãi.
+- **S247** · dòng 227 · Đừng oán giận người đời, đừng nổi giận vì những điều xúc phạm.
+- **S248** · dòng 229 · Trong trái tim mình, hãy tha thứ cho người đã khuất tất cả những điều mà ông ấy từng xúc phạm con, hãy thật lòng hòa giải với ông ấy.
+- **S249** · dòng 231 · Nếu con ăn năn, tức là con cũng yêu thương.
+- **S250** · dòng 231 · Và nếu con yêu thương, thì con đã thuộc về Thiên Chúa rồi…
+  - đọc: Và nếu con yêu thương, thì con đã thuộc về Thiên Chúa rồi,
+- **S251** · dòng 233 · Bằng tình yêu thương, mọi thứ đều có thể chuộc lại, mọi thứ đều có thể được cứu rỗi.
+- **S252** · dòng 235 · Nếu ngay cả ta, một con người tội lỗi cũng giống như con,
+- **S253** · dòng 235 · còn cảm thấy xúc động và thương xót con, thì Thiên Chúa còn thương xót con biết bao nhiêu nữa.
+- **S254** · dòng 237 · Tình yêu thương là một kho báu vô giá đến mức bằng nó, con có thể mua được cả thế gian,
+- **S255** · dòng 237 · và không chỉ chuộc lại những tội lỗi của chính mình, mà còn chuộc được cả những tội lỗi của người khác.
+- **S256** · dòng 239 · Hãy đi đi và đừng sợ hãi.
+- **S257** · dòng 241 · Ông làm dấu thánh giá ban phúc cho bà ba lần, rồi tháo từ cổ mình một bức thánh tượng nhỏ và đeo vào cổ bà.
+- **S258** · dòng 243 · Bà lặng lẽ cúi lạy ông sát đất.
+- **S259** · dòng 245 · Ông đứng dậy và vui vẻ nhìn một người đàn bà khỏe mạnh đang bế một đứa trẻ còn bú mẹ trên tay.
+- **S260** · dòng 247 · — Con từ Vyshegorye đến, cha yêu quý ạ.
+  - đọc: Con từ Vư sê gô ri ê đến, cha yêu quý ạ.
+- **S261** · dòng 249 · — Cũng cách đây sáu verst đấy, con đã phải vất vả mang theo đứa bé. Con cần điều gì?
+  - đọc: Cũng cách đây sáu véc xơ tơ đấy, con đã phải vất vả mang theo đứa bé. Con cần điều gì?
+- **S262** · dòng 251 · — Con đến để được nhìn thấy cha.
+  - đọc: Con đến để được nhìn thấy cha.
+- **S263** · dòng 251 · Con đã từng đến gặp cha rồi mà, hay cha quên rồi?
+- **S264** · dòng 251 · Trí nhớ của cha cũng chẳng tốt lắm đâu, nếu cha đã quên cả con.
+- **S265** · dòng 251 · Ở chỗ chúng con, người ta nói rằng cha đang đau ốm, con nghĩ bụng: thế thì mình sẽ đích thân đi thăm ông ấy.
+- **S266** · dòng 251 · Và bây giờ con đã nhìn thấy cha rồi, nhưng cha đau ốm gì đâu nào?
+- **S267** · dòng 251 · Cha sẽ còn sống thêm hai mươi năm nữa, thật đấy, xin Chúa ở cùng cha!
+  - đọc: Cha sẽ còn sống thêm hai mươi năm nữa, thật đấy, xin Chúa ở cùng cha.
+- **S268** · dòng 251 · Vả lại, có biết bao người cầu nguyện cho cha, chẳng lẽ cha lại đau ốm được sao?
+- **S269** · dòng 253 · — Cảm ơn con về tất cả mọi điều, người con yêu quý.
+  - đọc: Cảm ơn con về tất cả mọi điều, người con yêu quý.
+- **S270** · dòng 255 · — Nhân tiện, con cũng có một lời thỉnh cầu nhỏ thôi:
+  - đọc: Nhân tiện, con cũng có một lời thỉnh cầu nhỏ thôi:
+- **S271** · dòng 255 · đây là sáu mươi kopek, cha yêu quý ạ, xin cha hãy đem số tiền này cho một người đàn bà nào đó nghèo hơn con.
+  - đọc: đây là sáu mươi cô pếch, cha yêu quý ạ, xin cha hãy đem số tiền này cho một người đàn bà nào đó nghèo hơn con.
+- **S272** · dòng 255 · Khi lên đường đến đây, con đã nghĩ bụng: tốt hơn hết là mình sẽ bố thí thông qua ông ấy, ông ấy biết nên đem cho ai.
+- **S273** · dòng 257 · — Cảm ơn con, người con yêu quý, cảm ơn con, người tốt bụng. Ta yêu thương con.
+  - đọc: Cảm ơn con, người con yêu quý, cảm ơn con, người tốt bụng. Ta yêu thương con.
+- **S274** · dòng 257 · Ta nhất định sẽ làm như vậy.
+- **S275** · dòng 257 · Đứa bé trên tay con là con gái phải không?
+- **S276** · dòng 259 · — Con gái, cha là ánh sáng của chúng con ạ, Lizaveta.
+  - đọc: Con gái, cha là ánh sáng của chúng con ạ, Li da vê ta.
+- **S277** · dòng 261 · — Xin Chúa ban phúc cho cả hai mẹ con, cho con và cho đứa bé Lizaveta.
+  - đọc: Xin Chúa ban phúc cho cả hai mẹ con, cho con và cho đứa bé Li da vê ta.
+- **S278** · dòng 261 · Con đã làm cho trái tim ta vui lên, người mẹ ạ.
+- **S279** · dòng 261 · Tạm biệt các con yêu quý, tạm biệt những người thân yêu, những người đáng mến của ta.
+- **S280** · dòng 263 · Ông ban phúc cho tất cả mọi người và cúi mình thật sâu trước tất cả họ.
