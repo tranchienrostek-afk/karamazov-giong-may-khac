@@ -1,0 +1,246 @@
+{
+ "_ghi_chu": "Cấu hình Quyển II, Chương II (tệp Word 'Quyển thứ hai.docx'). Nguồn chép bằng tools/docx_to_nguon.py (docx không đặt style heading nên công cụ nhận heading theo dạng chữ). canh = [id, tiêu đề, dòng đầu, dòng cuối, camera]. Cảnh nào > ~390 từ thì tách đôi.",
+ "id": "q2c2",
+ "ten": "Quyển II, Chương II",
+ "nguon": "nguon/noi_dung_8.md",
+ "nguon_goc": "C:/desktop_folder/udemy/sach_noi/Quyển thứ hai.docx",
+ "tieu_de_bia": [
+  "Quyển thứ hai · Cuộc tụ họp không đúng chỗ",
+  "II. Lão hề"
+ ],
+ "phim": "output_v1_karamazov_q2c2.mp4",
+ "goi_anh": "2026-12-04_q2_chuong2",
+ "lech": [],
+ "tranh_mem": [],
+ "canh": [
+  [
+   "c00_bia",
+   "Bìa (dùng lại Chương III)",
+   1,
+   5,
+   [
+    "push"
+   ]
+  ],
+  [
+   "q2c2_01_phong_tu",
+   "Vào phòng tu: hai cha linh mục và chàng chủng sinh chờ sẵn",
+   7,
+   9,
+   [
+    "top_push",
+    "top_pull"
+   ]
+  ],
+  [
+   "q2c2_02_cui_chao",
+   "Nghi thức cúi chào; Miusov, Fyodor, Ivan, Kalganov chào theo cách của mình",
+   11,
+   25,
+   [
+    "top_push",
+    "top_pull"
+   ]
+  ],
+  [
+   "q2c2_03_thanh_tuong",
+   "Căn phòng tu nghèo nàn; thánh tượng, đèn dầu, tranh khắc",
+   27,
+   37,
+   [
+    "pan_r",
+    "push"
+   ]
+  ],
+  [
+   "q2c2_04_guong_mat",
+   "Miusov nhìn vị trưởng lão: nhỏ bé, lưng còng, đôi mắt sáng",
+   39,
+   49,
+   [
+    "top_push",
+    "top_pull"
+   ]
+  ],
+  [
+   "q2c2_05_dong_ho",
+   "Đồng hồ gõ mười hai tiếng; Fyodor: «Đúng giờ tuyệt đối»",
+   51,
+   57,
+   [
+    "top_push",
+    "top_pull"
+   ]
+  ],
+  [
+   "q2c2_06_canh_sat_truong",
+   "Chuyện Nápravnik: viên cảnh sát trưởng ở thị trấn nhỏ",
+   59,
+   87,
+   [
+    "pull",
+    "push"
+   ]
+  ],
+  [
+   "q2c2_07_cu_ba_ay",
+   "Chuyện «đã cù bà ấy rồi»; Miusov ghê tởm",
+   89,
+   107,
+   [
+    "top_push",
+    "top_pull"
+   ]
+  ],
+  [
+   "q2c2_08_ten_he",
+   "Fyodor tự nhận là tên hề, má nóng bừng",
+   109,
+   115,
+   [
+    "top_push",
+    "top_pull"
+   ]
+  ],
+  [
+   "q2c2_09_diderot",
+   "Diderot đến gặp Tổng giám mục Platon",
+   117,
+   133,
+   [
+    "pan_l",
+    "push"
+   ]
+  ],
+  [
+   "q2c2_10_chuyen_ngo_ngan",
+   "Miusov bực: «không thể chịu đựng nổi»; Fyodor đáp trả",
+   135,
+   143,
+   [
+    "top_push",
+    "top_pull"
+   ]
+  ],
+  [
+   "q2c2_11_phong_tu_xua",
+   "Trò hề trong phòng tu xưa nay chỉ có lòng thành kính",
+   145,
+   153,
+   [
+    "pull",
+    "push"
+   ]
+  ],
+  [
+   "q2c2_12_alyosha_khoc",
+   "Hai cha linh mục điềm tĩnh; Alyosha muốn khóc; Ivan, Rakitin",
+   155,
+   163,
+   [
+    "top_push",
+    "top_pull"
+   ]
+  ],
+  [
+   "q2c2_13_dung_ban_tam",
+   "Miusov xin lỗi; trưởng lão: «xin ông đừng bận tâm»",
+   165,
+   171,
+   [
+    "top_push",
+    "top_pull"
+   ]
+  ],
+  [
+   "q2c2_14_nhu_o_nha",
+   "«Hoàn toàn như ở nhà mình ư?»",
+   173,
+   181,
+   [
+    "top_push",
+    "top_pull"
+   ]
+  ],
+  [
+   "q2c2_15_phuc_thay",
+   "Fyodor nhổm dậy: «Phúc thay lòng dạ đã cưu mang ngài»",
+   183,
+   195,
+   [
+    "top_push",
+    "top_pull"
+   ]
+  ],
+  [
+   "q2c2_16_quy_sup",
+   "Fyodor quỳ sụp; trưởng lão mỉm cười",
+   197,
+   209,
+   [
+    "top_push",
+    "top_pull"
+   ]
+  ],
+  [
+   "q2c2_17_noi_doi",
+   "Lời trưởng lão về người nói dối chính mình",
+   211,
+   223,
+   [
+    "top_push",
+    "top_pull"
+   ]
+  ],
+  [
+   "q2c2_18_bi_xuc_pham",
+   "Fyodor hôn tay: «bị xúc phạm vì lý do thẩm mỹ»",
+   225,
+   231,
+   [
+    "top_push",
+    "top_pull"
+   ]
+  ],
+  [
+   "q2c2_19_thanh_cam_dau",
+   "Chuyện vị thánh cầm đầu mình; Miusov chối",
+   233,
+   245,
+   [
+    "top_push",
+    "top_pull"
+   ]
+  ],
+  [
+   "q2c2_20_vay_ban",
+   "Miusov chạm tự ái: «ông làm vấy bẩn mọi thứ ông chạm tới»",
+   247,
+   255,
+   [
+    "top_push",
+    "top_pull"
+   ]
+  ],
+  [
+   "q2c2_21_roi_phong",
+   "Trưởng lão đứng dậy, Alyosha dìu ông xuống cầu thang",
+   257,
+   265,
+   [
+    "pan_r",
+    "push"
+   ]
+  ],
+  [
+   "q2c2_22_bang_khen",
+   "Fyodor giữ ông lại ở cửa: «bằng khen»",
+   267,
+   283,
+   [
+    "top_push",
+    "top_pull"
+   ]
+  ]
+ ]
+}
